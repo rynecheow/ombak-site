@@ -1,6 +1,6 @@
 # ombak-site
 
-The public pages for Ombak, a tile-laying strategy game for iPhone, iPad, Mac and Apple TV: the home page,
+The public pages for Ombak, a tile-laying strategy game for iPhone, iPad, Mac, Apple TV and Apple Vision Pro: the home page,
 `support/`, and `privacy/`, the privacy policy that the App Store listing and the app link to.
 GitHub Pages serves them from `main`.
 
