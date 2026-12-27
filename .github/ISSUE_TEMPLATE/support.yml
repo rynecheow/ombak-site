@@ -1,0 +1,25 @@
+name: Support request
+description: Ask for help with Ombak, or report a problem.
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this request. Please leave out your email address and other personal details, also in screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would you like to know?
+      description: For a problem, say what you did just before it. A screenshot helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options: [iPhone, iPad, Mac, Apple TV]
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System version
+      description: On the device, open Settings, General, About. On a Mac, open the Apple menu, About This Mac.
